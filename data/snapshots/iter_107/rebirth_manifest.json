@@ -1,0 +1,22 @@
+{
+  "next_iteration": 108,
+  "new_repo_name": "v108",
+  "new_repo_url": "https://github.com/sifihub/v108",
+  "current_repo": "v107",
+  "snapshot_path": "data/snapshots/iter_107",
+  "memory_stats": {
+    "beliefs": 6,
+    "memories": 610,
+    "interactions": 539,
+    "lineage": 36,
+    "performance": 0,
+    "reflections": 0,
+    "working_memory": 6,
+    "selector_strategies": 0,
+    "source_assets": 12332,
+    "posted_sources": 152,
+    "engaged_sources": 2138
+  },
+  "ancestor_repo": "v107",
+  "private_repo": false
+}
